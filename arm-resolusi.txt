@@ -2,3 +2,5 @@ ARM RESOLUSI
 - Konsisten untuk mebuat projek
 - membuat platform untuk umkm
 - Membuat Forum Diskusi
+- Membuat Platform Pedagang dipasar tradisional
+- Kolaborasi dengan lebih banyak mitra
